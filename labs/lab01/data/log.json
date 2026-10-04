@@ -1,0 +1,62 @@
+[
+    {
+        "timestamp": "2026-09-23T20:41:08.867622",
+        "event": "login",
+        "args": [
+            "user1",
+            "6edfdb4e91caeb582ce7abc6fcb32eb00b86bcced18e4afc4eda08135431901dc3eb73245ad9d8a0a67664b161c4219c46e3e9d7d57a97b2b9c063155fe5d700",
+            "labs/lab01/data/users.csv"
+        ],
+        "result": "success"
+    },
+    {
+        "timestamp": "2026-09-23T20:41:08.869773",
+        "event": "login",
+        "args": [
+            "user1",
+            "wrong_hash_example",
+            "labs/lab01/data/users.csv"
+        ],
+        "result": "wrong_password"
+    },
+    {
+        "timestamp": "2026-10-04T16:08:45.974140+00:00",
+        "event": "login",
+        "args": [
+            "user1",
+            "6edfdb4e91caeb582ce7abc6fcb32eb00b86bcced18e4afc4eda08135431901dc3eb73245ad9d8a0a67664b161c4219c46e3e9d7d57a97b2b9c063155fe5d700",
+            "labs/lab01/data/users.csv"
+        ],
+        "result": "success"
+    },
+    {
+        "timestamp": "2026-10-04T16:08:45.989472+00:00",
+        "event": "login",
+        "args": [
+            "user1",
+            "wrong_hash_example",
+            "labs/lab01/data/users.csv"
+        ],
+        "result": "wrong_password"
+    },
+    {
+        "timestamp": "2026-10-04T16:54:00.942396+00:00",
+        "event": "login",
+        "args": [
+            "admin",
+            "89f9f69bf7ddd8d9fcc980b1276b1fe8de98aa651a148338ac96c99f3383c9eace5bf0b7e3db0b1802e4b453d835d323cc21058be5e586e9b4d34255ed82f2db",
+            "labs/lab01/data/users.csv"
+        ],
+        "result": "success"
+    },
+    {
+        "timestamp": "2026-10-04T16:54:00.959108+00:00",
+        "event": "login",
+        "args": [
+            "admin",
+            "wrong_hash_example",
+            "labs/lab01/data/users.csv"
+        ],
+        "result": "wrong_password"
+    }
+]
