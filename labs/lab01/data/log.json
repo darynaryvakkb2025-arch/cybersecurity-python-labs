@@ -58,5 +58,35 @@
             "labs/lab01/data/users.csv"
         ],
         "result": "wrong_password"
+    },
+    {
+        "timestamp": "2026-10-04T17:09:36.761322+00:00",
+        "event": "login",
+        "args": [
+            "admin",
+            "AdminSuperPassword2023!",
+            "labs/lab01/data/users.csv"
+        ],
+        "result": "success"
+    },
+    {
+        "timestamp": "2026-10-04T17:09:36.778246+00:00",
+        "event": "login",
+        "args": [
+            "user1",
+            "WrongPassword12345!",
+            "labs/lab01/data/users.csv"
+        ],
+        "result": "wrong_password"
+    },
+    {
+        "timestamp": "2026-10-04T17:09:36.787972+00:00",
+        "event": "login",
+        "args": [
+            "user4",
+            "",
+            "labs/lab01/data/users.csv"
+        ],
+        "result": "Exception: Логін або пароль не можуть бути порожніми."
     }
 ]
