@@ -10,12 +10,10 @@ from shared.student import GROUP_NAME, STUDENT_NAME, VARIANT_NUMBER
 
 
 def main():
-    print("=" * 60)
     print("ЛАБОРАТОРНА РОБОТА №1")
     print(f"Студент: {STUDENT_NAME}")
     print(f"Група:   {GROUP_NAME}")
     print(f"Варіант: {VARIANT_NUMBER}")
-    print("=" * 60)
 
     run_task1()
     run_task2()

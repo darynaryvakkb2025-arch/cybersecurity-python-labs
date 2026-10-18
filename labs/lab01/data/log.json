@@ -88,5 +88,125 @@
             "labs/lab01/data/users.csv"
         ],
         "result": "Exception: Логін або пароль не можуть бути порожніми."
+    },
+    {
+        "timestamp": "2026-10-05T09:43:11.527039+00:00",
+        "event": "login",
+        "args": [
+            "admin",
+            "AdminSuperPassword2023!",
+            "labs/lab01/data/users.csv"
+        ],
+        "result": "success"
+    },
+    {
+        "timestamp": "2026-10-05T09:43:11.547668+00:00",
+        "event": "login",
+        "args": [
+            "user1",
+            "WrongPassword12345!",
+            "labs/lab01/data/users.csv"
+        ],
+        "result": "wrong_password"
+    },
+    {
+        "timestamp": "2026-10-05T09:43:11.571575+00:00",
+        "event": "login",
+        "args": [
+            "user4",
+            "",
+            "labs/lab01/data/users.csv"
+        ],
+        "result": "Exception: Логін або пароль не можуть бути порожніми."
+    },
+    {
+        "timestamp": "2026-10-12T06:20:45.186555+00:00",
+        "event": "login",
+        "args": [
+            "admin",
+            "AdminSuperPassword2023!",
+            "labs/lab01/data/users.csv"
+        ],
+        "result": "success"
+    },
+    {
+        "timestamp": "2026-10-12T06:20:45.205476+00:00",
+        "event": "login",
+        "args": [
+            "user1",
+            "WrongPassword12345!",
+            "labs/lab01/data/users.csv"
+        ],
+        "result": "wrong_password"
+    },
+    {
+        "timestamp": "2026-10-12T06:20:45.218787+00:00",
+        "event": "login",
+        "args": [
+            "user4",
+            "",
+            "labs/lab01/data/users.csv"
+        ],
+        "result": "Exception: Логін або пароль не можуть бути порожніми."
+    },
+    {
+        "timestamp": "2026-10-12T06:24:25.666191+00:00",
+        "event": "login",
+        "args": [
+            "admin",
+            "AdminSuperPassword2023!",
+            "labs/lab01/data/users.csv"
+        ],
+        "result": "success"
+    },
+    {
+        "timestamp": "2026-10-12T06:24:25.691916+00:00",
+        "event": "login",
+        "args": [
+            "user1",
+            "WrongPassword12345!",
+            "labs/lab01/data/users.csv"
+        ],
+        "result": "wrong_password"
+    },
+    {
+        "timestamp": "2026-10-12T06:24:25.720418+00:00",
+        "event": "login",
+        "args": [
+            "user4",
+            "",
+            "labs/lab01/data/users.csv"
+        ],
+        "result": "Exception: Логін або пароль не можуть бути порожніми."
+    },
+    {
+        "timestamp": "2026-10-12T06:27:04.322598+00:00",
+        "event": "login",
+        "args": [
+            "admin",
+            "AdminSuperPassword2023!",
+            "labs/lab01/data/users.csv"
+        ],
+        "result": "success"
+    },
+    {
+        "timestamp": "2026-10-12T06:27:04.348131+00:00",
+        "event": "login",
+        "args": [
+            "user1",
+            "WrongPassword12345!",
+            "labs/lab01/data/users.csv"
+        ],
+        "result": "wrong_password"
+    },
+    {
+        "timestamp": "2026-10-12T06:27:04.413081+00:00",
+        "event": "login",
+        "args": [
+            "user4",
+            "",
+            "labs/lab01/data/users.csv"
+        ],
+        "result": "Exception: Логін або пароль не можуть бути порожніми."
     }
 ]

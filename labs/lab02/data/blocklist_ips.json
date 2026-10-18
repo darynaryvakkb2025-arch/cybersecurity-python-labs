@@ -1,0 +1,6 @@
+{
+    "analysis_time": "2026-10-18 20:20:11 UTC",
+    "threshold": 5,
+    "window_minutes": 5,
+    "blocked_ips": []
+}

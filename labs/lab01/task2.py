@@ -1,5 +1,7 @@
-
-def check_access(user_info: dict, resource_level: int, blocked_users: set) -> tuple[bool, str]:
+# багаторівнева система контролю доступу
+def check_access(
+    user_info: dict, resource_level: int, blocked_users: set
+) -> tuple[bool, str]:
     """Перевіряє доступ користувача до ресурсу."""
     if not user_info:
         return False, "User not found"
@@ -73,9 +75,7 @@ def run_task2() -> None:
     security_levels = ("Guest", "Employee", "Privileged", "Executive")
     blocked_users = {"legacy_sys", "malicious_user", "expired_guest"}
 
-    print("\n" + "=" * 50)
     print("ЗАВДАННЯ 2: Система контролю доступу")
-    print("=" * 50)
 
     print("Рівні безпеки ресурсів:")
     for name, level in resources:

@@ -29,7 +29,7 @@ def validate_password(password: str, criteria: dict, forbidden: set) -> str:
 def run_task1() -> None:
     """Основна функція виконання Завдання 1."""
     passwords = [
-        "Security@2023",
+        "Security2023",
         "pass",
         "MyStr0ng#Key",
         "root",
@@ -37,7 +37,7 @@ def run_task1() -> None:
         "user",
         "Protec7!Pass",
         "1234",
-        "Elite@Secur1ty",
+        "EliteSecur1ty",
         "admin123",
     ]
 
@@ -57,11 +57,8 @@ def run_task1() -> None:
         "password",
     }
 
-    print("\n" + "=" * 50)
     print("ЗАВДАННЯ 1: Аналіз надійності паролів")
-    print("=" * 50)
     print(f"{'Пароль':<20} | {'Статус':<15}")
-    print("-" * 38)
 
     for pwd in passwords:
         status = validate_password(pwd, criteria, forbidden_passwords)
