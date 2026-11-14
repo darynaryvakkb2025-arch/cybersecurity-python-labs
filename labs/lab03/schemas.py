@@ -20,11 +20,10 @@ class RecordCreate(BaseModel):
     value: int = Field(ge=0)  # Варіант 4: int >= 0
     status: Literal["new", "in_progress", "done"]
 
-
 class RecordReplace(RecordCreate):
     pass
 
 
 class RecordRead(RecordCreate):
-    id: int = Field(gt=0)
+    id: int = Field(gtі=0)
     category_name: str

@@ -1,3 +1,4 @@
+#підключення до бази даних SQLite та ініціалізація таблиць за допомогою SQL-скрипту.
 import sqlite3
 from contextlib import closing
 from pathlib import Path
