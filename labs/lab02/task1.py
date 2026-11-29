@@ -14,7 +14,7 @@ SESSION_TIMEOUT_SEC = 900
 class User:
     def __init__(self, username, email, role="user", active=True, password=None):
         self.username = username
-        self.email = email  # Викличе сеттер з валідацією
+        self.email = email
         self.role = role
         self.active = active
 
@@ -30,14 +30,14 @@ class User:
 
     @email.setter
     def email(self, value):
-        # Проста перевірка формату email через регулярний вираз
+
         pattern = r"^[a-zA-Z][a-zA-Z0-9_. -]{2,63}@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$"
         if not re.match(pattern, value):
             raise ValueError(f"Неправильний формат email: {value}")
         self.__email = value
 
     def set_password(self, password):
-        # Генеруємо випадкову сіль та хешуємо пароль
+
         self.__password_salt = os.urandom(16)
         self.__password_hash = hashlib.pbkdf2_hmac(
             "sha256", password.encode("utf-8"), self.__password_salt, ITERATIONS

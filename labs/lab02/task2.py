@@ -77,7 +77,7 @@ class SSHLogAnalyzer:
             f"[INFO] Оброблено {line_count} рядків (Часовий діапазон: {self.time_range_str})"
         )
 
-        # Пошук брутфорсу через прості цикли
+        # Пошук брутфорсу
         for ip, attempts in attempts_by_ip.items():
             attempts.sort(key=lambda x: x["time"])
 
@@ -128,11 +128,11 @@ class SSHLogAnalyzer:
         for ip in list(self.bruteforce_ips.keys()):
             print(ip)
 
-    def export_blocklist(self, output_path: str):
+    def export_blocklist(self, output_path: str):  # експорт чорного списку у JSON
         output_file = Path(output_path)
         output_file.parent.mkdir(parents=True, exist_ok=True)
 
-        report_data = {
+        report_data = {  # формуємо дані для JSON-звіту
             "analysis_time": datetime.now(timezone.utc).strftime(
                 "%Y-%m-%d %H:%M:%S UTC"
             ),
@@ -142,7 +142,9 @@ class SSHLogAnalyzer:
         }
 
         with open(output_file, "w", encoding="utf-8") as f:
-            json.dump(report_data, f, indent=4, ensure_ascii=False)
+            json.dump(
+                report_data, f, indent=4, ensure_ascii=False
+            )  # Зберігаємо дані у JSON-файл
 
         print(f"[INFO] Чорний список успішно експортовано до {output_path}")
 
