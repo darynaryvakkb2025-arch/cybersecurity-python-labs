@@ -14,7 +14,7 @@ class ApiClientError(Exception):
 
 
 def build_headers() -> dict[str, str]:
-    """Формує HTTP-заголовки для запиту, додаючи apiKey за наявності."""
+    
     headers = {"Accept": "application/json"}
     api_key = os.getenv("NVD_API_KEY")
     if api_key is not None:
@@ -25,7 +25,7 @@ def build_headers() -> dict[str, str]:
 
 
 def fetch_response(cve_id: str) -> Any:
-    """Виконує GET-запит до NVD API за вказаним CVE ID та повертає декодований JSON."""
+    
     headers = build_headers()
     try:
         response = requests.get(

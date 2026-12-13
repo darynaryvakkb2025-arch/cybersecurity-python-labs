@@ -20,7 +20,7 @@ def sample_payload() -> dict:
     return copy.deepcopy(data)
 
 
-# --- Тести аналізу (Варіант 4: score >= 8.0 та userInteraction == "NONE") ---
+
 
 
 @pytest.mark.parametrize(
